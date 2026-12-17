@@ -8,7 +8,7 @@
 
 <h3>Software &amp; AI Engineer</h3>
 
-<a href="https://www.linkedin.com/in/huzaifakamaalkhan/"><img src="assets/svg/btn-linkedin.svg?v=3836e489" height="40" alt="LinkedIn"></a> <a href="https://huzaifa-khan-portfolio.onrender.com/"><img src="assets/svg/btn-googlechrome.svg?v=101e5657" height="40" alt="Portfolio"></a> <a href="mailto:huzaifakamaalkhan@gmail.com"><img src="assets/svg/btn-gmail.svg?v=eefb3be9" height="40" alt="Email"></a> <a href="https://leetcode.com/u/Huzaifa_Khan11/"><img src="assets/svg/btn-leetcode.svg?v=a6c98269" height="40" alt="LeetCode"></a>
+<a href="https://www.linkedin.com/in/huzaifakamaalkhan/"><img src="assets/svg/btn-linkedin.svg?v=3836e489" height="40" alt="LinkedIn"></a> <a href="https://huzaifa-portfolio.hkofficial.in/"><img src="assets/svg/btn-googlechrome.svg?v=101e5657" height="40" alt="Portfolio"></a> <a href="mailto:huzaifakamaalkhan@gmail.com"><img src="assets/svg/btn-gmail.svg?v=eefb3be9" height="40" alt="Email"></a> <a href="https://leetcode.com/u/Huzaifa_Khan11/"><img src="assets/svg/btn-leetcode.svg?v=a6c98269" height="40" alt="LeetCode"></a>
 
 <img src="assets/svg/views-left.svg?v=6c49476a" height="28" align="middle" alt="Profile views:"><img src="https://api.visitorbadge.io/api/visitors?path=huzaifakhan-1-profile-readme&label=&labelColor=%23052E16&countColor=%23052E16&style=flat-square" align="middle" alt="live view count"><img src="assets/svg/views-right.svg?v=e8c53504" height="28" align="middle" alt="">
 
