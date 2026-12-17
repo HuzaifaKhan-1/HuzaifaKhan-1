@@ -2,9 +2,11 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/svg/hero-dark.svg?v=02d46b4a">
-  <img src="assets/svg/hero-light.svg?v=b8502b82" width="100%" alt="Huzaifa Khan — AI Engineer and Software Engineer. A green hacker portrait resolves into a photo, while a code editor types an agent that flows into a neural network.">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/svg/hero-dark.svg?v=754c38b8">
+  <img src="assets/svg/hero-light.svg?v=6991481d" width="100%" alt="Huzaifa Khan — Software &amp; AI Engineer. A green hacker portrait resolves into a photo next to Huzaifa Khan in script typography.">
 </picture>
+
+<h3>Software &amp; AI Engineer</h3>
 
 <a href="https://www.linkedin.com/in/huzaifakamaalkhan/"><img src="assets/svg/btn-linkedin.svg?v=3836e489" height="40" alt="LinkedIn"></a> <a href="https://huzaifa-khan-portfolio.onrender.com/"><img src="assets/svg/btn-googlechrome.svg?v=101e5657" height="40" alt="Portfolio"></a> <a href="mailto:huzaifakamaalkhan@gmail.com"><img src="assets/svg/btn-gmail.svg?v=eefb3be9" height="40" alt="Email"></a> <a href="https://leetcode.com/u/Huzaifa_Khan11/"><img src="assets/svg/btn-leetcode.svg?v=a6c98269" height="40" alt="LeetCode"></a>
 
